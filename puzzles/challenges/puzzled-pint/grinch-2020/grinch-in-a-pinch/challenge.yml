@@ -1,0 +1,22 @@
+name: "The Grinch: Grinch in a Pinch"
+author: Puzzled Pint
+category: "Puzzled Pint – The Grinch"
+description: "A meta puzzle from the December 2020 Puzzled Pint set *The Grinch* (puzzle by [Puzzled Pint](https://puzzledpint.org), CC BY-NC-SA 4.0). Download the PDF and solve it. This meta uses the answers of the other puzzles in the set. Submit the answer word or phrase, optionally wrapped as `XMAS{...}`. Case and spaces don't matter."
+attribution: 'Puzzle by Puzzled Pint (https://puzzledpint.org), CC BY-NC-SA 4.0. Original: https://puzzledpint.org/archive-puzzles/december-2020/'
+value: 200
+type: standard
+
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*MAX\s*\}?', data: case_insensitive}
+
+files:
+  - dist/Meta_-_The_Grinch.pdf
+  - dist/Answer_Sheet_-_The_Grinch.pdf
+  - dist/CodeSheet-201912.pdf
+  - dist/Intro_-_The_Grinch.pdf
+
+hints:
+  - {content: "The four pictures stand for the four main-set answers, numbered 1-4 from top to bottom. For each clue, draw a line from its first letter in the left-numbered answer to its last letter in the right-numbered answer, then look at what the lines draw.", cost: 50}
+
+state: visible
+version: "0.1"

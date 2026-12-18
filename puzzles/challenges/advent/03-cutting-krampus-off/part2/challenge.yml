@@ -1,0 +1,30 @@
+name: "Cutting Krampus Off (Part 2)"
+author: "Game Master"
+category: "Workshop Coding"
+description: |
+  Krampus is heading for `sleigh-ctl`, the sleigh's flight controller. Santa agrees to
+  **disable some firewall rules**, but each rule's `cost` is how much disabling it would
+  disrupt toy production. Use the **same input as Part 1**.
+
+  Disable a set of rules so that Krampus can no longer reach `sleigh-ctl` from
+  `krampus-laptop` in any way. What is the **smallest possible total cost** of the rules
+  you disable?
+
+  In the Part 1 example, disabling `elf-ws-01 -> kafka-01` (3) and `db-01 -> sleigh-ctl`
+  (6) cuts Krampus off for a total cost of `9`, and nothing cheaper works.
+
+  Submit the number, e.g. `9` or `XMAS{9}`.
+value: 250
+type: standard
+state: visible
+version: "0.1"
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*372\s*\}?', data: case_insensitive}
+tags:
+  - coding
+  - graphs
+  - hard
+requirements:
+  - "Cutting Krampus Off (Part 1)"
+hints:
+  - {content: "Treat each cost as a capacity. The cheapest cut equals the maximum flow from krampus-laptop to sleigh-ctl (the max-flow min-cut theorem). Edmonds-Karp is enough at this size.", cost: 60}

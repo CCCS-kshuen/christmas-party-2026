@@ -1,0 +1,16 @@
+name: "Reason's Greetings: Spin the Dreidels"
+author: Puzzled Pint
+category: "Puzzled Pint – Reason's Greetings"
+description: "A bonus puzzle from the December 2014 Puzzled Pint set *Reason's Greetings* (puzzle by [Puzzled Pint](https://puzzledpint.org), CC BY-NC-SA 4.0). Download the PDF and solve it. An optional extra puzzle that doesn't need the other answers. Submit the answer word or phrase, optionally wrapped as `XMAS{...}`. Case and spaces don't matter."
+attribution: 'Puzzle by Puzzled Pint (https://puzzledpint.org), CC BY-NC-SA 4.0. Original: https://puzzledpint.org/archive-puzzles/puzzles-december-2014/'
+value: 150
+type: standard
+
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*LATKES\s*\}?', data: case_insensitive}
+
+files:
+  - dist/sw_dreidel_final.pdf
+
+state: visible
+version: "0.1"

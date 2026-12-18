@@ -1,0 +1,21 @@
+name: "The Nightmare Before Christmas: Spiral Hill"
+author: Puzzled Pint
+category: "Puzzled Pint – The Nightmare Before Christmas"
+description: "A meta puzzle from the December 2018 Puzzled Pint set *The Nightmare Before Christmas* (puzzle by [Puzzled Pint](https://puzzledpint.org), CC BY-NC-SA 4.0). Download the PDF and solve it. This meta uses the answers of the other puzzles in the set. Submit the answer word or phrase, optionally wrapped as `XMAS{...}`. Case and spaces don't matter."
+attribution: 'Puzzle by Puzzled Pint (https://puzzledpint.org), CC BY-NC-SA 4.0. Original: https://puzzledpint.org/archive-puzzles/puzzles-december-2018/'
+value: 200
+type: standard
+
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*VALENTINE[''’]?S\s*\}?', data: case_insensitive}
+
+files:
+  - dist/03_Dec2018_Meta.pdf
+  - dist/2018-12-answer-sheet.pdf
+  - dist/00_Dec2018_Location.pdf
+
+hints:
+  - {content: "Use the main-set answers to fill in the blanks in the word list, then fit every entry into the spiral. The holiday doors from the location puzzle may help too.", cost: 50}
+
+state: visible
+version: "0.1"

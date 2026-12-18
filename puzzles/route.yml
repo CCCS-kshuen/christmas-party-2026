@@ -1,0 +1,58 @@
+tracks:
+  - id: puzzles
+    title: "Puzzles"
+    chapters:
+      - id: a1
+        title: "Warm-up"
+        story: |
+          Welcome to the **Elf Incident Response Team**! Krampus broke into the North Pole's IT last night
+          and scrambled the archive. Somewhere in the mess is an old case file about a certain green grump
+          from Whoville. Start with the first page and get your puzzle brain warmed up.
+        puzzles:
+          - puzzled-pint/grinch-2020/a-lusterless-light
+      - id: a2
+        title: "The Grinch Files"
+        story: |
+          Nice work, responder. The rest of the Grinch case file has turned up, but Krampus shuffled every
+          page. Four puzzles stand between you and the full story. Crack them all, and the archive elves
+          can start putting Whoville back in order.
+        puzzles:
+          - puzzled-pint/grinch-2020/who-got-what
+          - puzzled-pint/grinch-2020/a-dolorous-din
+          - puzzled-pint/grinch-2020/evermean
+          - puzzled-pint/grinch-2020/least-of-a-feast
+      - id: a3
+        title: "Grinch in a Pinch"
+        story: |
+          The pages are back, but the case file is still locked. Krampus left one last riddle on the cover,
+          and it seems to know everything you just read. Pull it all together and close the Grinch file
+          for good.
+        puzzles:
+          - puzzled-pint/grinch-2020/grinch-in-a-pinch
+  - id: coding
+    title: "Workshop Coding"
+    chapters:
+      - id: b1
+        title: "Badge Trouble"
+        story: |
+          **Shifty from Elf Security** needs a coder, fast. Somebody slipped through the **Bifrost Gate**
+          during the break-in, and the badge logs are the only witness. Grab the log and start counting
+          elves.
+        puzzles:
+          - advent/01-badge-trouble
+          - advent/01-badge-trouble/part2
+      - id: b2
+        title: "Snowflake Cipher"
+        story: |
+          Shifty is impressed, and a little too proud of his new home-made cipher. He swears it's
+          unbreakable and has sent you an encrypted memo to prove it. Time to find out whether Krampus
+          could have read it too.
+        puzzles:
+          - advent/02-snowflake-cipher
+          - advent/02-snowflake-cipher/part2
+bonus:
+  title: "Bonus: The Deep Archive"
+  story: |
+    Both cases closed! Santa is thrilled, but the archive goes much deeper than Whoville. Krampus scrambled
+    years of North Pole puzzles and left a few traps in the workshop code. Solve as many as you can: every
+    point counts towards the leaderboard and settles any tie.

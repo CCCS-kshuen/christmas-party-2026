@@ -1,0 +1,21 @@
+name: "The Grinch: A Dolorous Din"
+author: Puzzled Pint
+category: "Puzzled Pint – The Grinch"
+description: "A puzzle from the December 2020 Puzzled Pint set *The Grinch* (puzzle by [Puzzled Pint](https://puzzledpint.org), CC BY-NC-SA 4.0). Download the PDF and solve it. Submit the answer word or phrase, optionally wrapped as `XMAS{...}`. Case and spaces don't matter."
+attribution: 'Puzzle by Puzzled Pint (https://puzzledpint.org), CC BY-NC-SA 4.0. Original: https://puzzledpint.org/archive-puzzles/december-2020/'
+value: 100
+type: standard
+
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*HIGH[\s_-]*C\s*\}?', data: case_insensitive}
+
+files:
+  - dist/Main_Set_-_The_Grinch_2.pdf
+  - dist/CodeSheet-201912.pdf
+  - dist/Intro_-_The_Grinch.pdf
+
+hints:
+  - {content: "Every staff uses a different encoding (binary, Morse, semaphore, Braille, ternary). Decode each line, then say it out loud: each phrase sounds like a letter.", cost: 25}
+
+state: visible
+version: "0.1"

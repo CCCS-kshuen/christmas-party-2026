@@ -1,0 +1,19 @@
+name: "The Nightmare Before Christmas: Making Christmas"
+author: Puzzled Pint
+category: "Puzzled Pint – The Nightmare Before Christmas"
+description: "A puzzle from the December 2018 Puzzled Pint set *The Nightmare Before Christmas* (puzzle by [Puzzled Pint](https://puzzledpint.org), CC BY-NC-SA 4.0). Download the PDF and solve it. Submit the answer word or phrase, optionally wrapped as `XMAS{...}`. Case and spaces don't matter."
+attribution: 'Puzzle by Puzzled Pint (https://puzzledpint.org), CC BY-NC-SA 4.0. Original: https://puzzledpint.org/archive-puzzles/puzzles-december-2018/'
+value: 100
+type: standard
+
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*DEMO\s*\}?', data: case_insensitive}
+
+files:
+  - dist/2018-12-making-christmas.pdf
+
+hints:
+  - {content: "This is Battleships with toys: the train is 4 cells, dolls 3, boats 2, balls 1, and no two toys touch, not even diagonally. 'Anchors away' tells you which cells to read.", cost: 25}
+
+state: visible
+version: "0.1"

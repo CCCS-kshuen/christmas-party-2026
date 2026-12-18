@@ -1,0 +1,21 @@
+name: "The Grinch: Least of a Feast"
+author: Puzzled Pint
+category: "Puzzled Pint – The Grinch"
+description: "A puzzle from the December 2020 Puzzled Pint set *The Grinch* (puzzle by [Puzzled Pint](https://puzzledpint.org), CC BY-NC-SA 4.0). Download the PDF and solve it. Submit the answer word or phrase, optionally wrapped as `XMAS{...}`. Case and spaces don't matter."
+attribution: 'Puzzle by Puzzled Pint (https://puzzledpint.org), CC BY-NC-SA 4.0. Original: https://puzzledpint.org/archive-puzzles/december-2020/'
+value: 100
+type: standard
+
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*GUACAMOLE\s*\}?', data: case_insensitive}
+
+files:
+  - dist/Main_Set_-_The_Grinch_4.pdf
+  - dist/CodeSheet-201912.pdf
+  - dist/Intro_-_The_Grinch.pdf
+
+hints:
+  - {content: "Every bold cooking verb is a fixed letter operation. For example, 'Chop' drops the first letter (BOATS -> OATS). Work out the others from the finished dishes, then cook the mystery recipe.", cost: 25}
+
+state: visible
+version: "0.1"

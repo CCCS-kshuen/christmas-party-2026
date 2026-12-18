@@ -1,0 +1,35 @@
+name: "Shifty's Snowflake Cipher (Part 1)"
+author: "Game Master"
+category: "Workshop Coding"
+description: |
+  Shifty from Elf Security invented the **Snowflake Cipher** ("unbreakable!") and sent you
+  an encrypted memo. Your input has two messages. This part only needs the **first** one,
+  which comes with its seed.
+
+  The cipher keeps a number `s`, which starts as the **seed**. For every byte of the
+  message, in order:
+
+  1. Update `s = (1103515245 * s + 12345) mod 2^31`
+  2. The key byte is `(s >> 16) & 255`, i.e. bits 16–23 of the new `s`.
+  3. XOR the message byte with the key byte.
+
+  Encrypting and decrypting are the same operation. Messages are hex-encoded.
+
+  Example: with seed `1`, the first two key bytes are `198` and `126`, so the text
+  `HI` (`0x48 0x49`) encrypts to `8e37`. Decrypting `8e37` with seed `1` gives `HI` again.
+
+  Decrypt the first message. The flag (`XMAS{...}`) is inside.
+value: 150
+type: standard
+state: visible
+version: "0.1"
+flags:
+  - {type: static, content: "XMAS{sh1fty_s4ys_n3v3r_r0ll_y0ur_0wn_crypt0}", data: case_insensitive}
+files:
+  - dist/input.txt
+tags:
+  - coding
+  - crypto
+  - medium
+hints:
+  - {content: "Use Python integers, or 64-bit ones in other languages: 1103515245 * s overflows 32 bits. Take the modulo after the multiply and add.", cost: 35}

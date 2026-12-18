@@ -1,0 +1,24 @@
+name: "Shifty's Snowflake Cipher (Part 2)"
+author: "Game Master"
+category: "Workshop Coding"
+description: |
+  Shifty's memo has some bad news: **Krampus uses the Snowflake Cipher too**. The
+  **second message** in your input (same input as Part 1) is one of his notes, and its
+  seed is missing.
+
+  Use what the memo told you to recover Krampus's seed, then decrypt his note. The flag
+  (`XMAS{...}`) is inside.
+value: 150
+type: standard
+state: visible
+version: "0.1"
+flags:
+  - {type: static, content: "XMAS{kr4mpus_s33d_2a9341_cr4ck3d}", data: case_insensitive}
+tags:
+  - coding
+  - crypto
+  - medium
+requirements:
+  - "Shifty's Snowflake Cipher (Part 1)"
+hints:
+  - {content: "Known plaintext + a small seed space = brute force. Try every seed below 2^24, and reject a seed as soon as the first key byte is wrong.", cost: 35}

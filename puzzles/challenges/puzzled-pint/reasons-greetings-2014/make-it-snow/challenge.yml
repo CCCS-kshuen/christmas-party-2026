@@ -1,0 +1,16 @@
+name: "Reason's Greetings: Make It Snow!"
+author: Puzzled Pint
+category: "Puzzled Pint – Reason's Greetings"
+description: "A puzzle from the December 2014 Puzzled Pint set *Reason's Greetings* (puzzle by [Puzzled Pint](https://puzzledpint.org), CC BY-NC-SA 4.0). Download the PDF and solve it. Submit the answer word or phrase, optionally wrapped as `XMAS{...}`. Case and spaces don't matter."
+attribution: 'Puzzle by Puzzled Pint (https://puzzledpint.org), CC BY-NC-SA 4.0. Original: https://puzzledpint.org/archive-puzzles/puzzles-december-2014/'
+value: 100
+type: standard
+
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*MADONNA\s*\}?', data: case_insensitive}
+
+files:
+  - dist/ds_make-it-snow_final.pdf
+
+state: visible
+version: "0.1"

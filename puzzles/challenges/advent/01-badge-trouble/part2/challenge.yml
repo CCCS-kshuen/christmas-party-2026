@@ -1,0 +1,32 @@
+name: "Badge Trouble at the Bifrost Gate (Part 2)"
+author: "Game Master"
+category: "Workshop Coding"
+description: |
+  Shifty is sure that Krampus **cloned one elf's badge** and has been swiping it at the same
+  time as its real owner. Use the **same input as Part 1**.
+
+  Every badge starts the day **outside**. A swipe is **impossible** if the badge swipes
+  `IN` while it's already inside, or `OUT` while it's already outside. After every swipe,
+  possible or not, the badge counts as inside after an `IN` and outside after an `OUT`.
+
+  Exactly one badge has impossible swipes. Your answer is that badge's **number** (the
+  digits after `elf-`) **multiplied by** its number of impossible swipes.
+
+  In the Part 1 example, `elf-4242` swipes `IN` at `00:00:41` while already inside, and
+  `OUT` at `00:00:58` while already outside. That's 2 impossible swipes, so the answer
+  is `4242 * 2 = 8484`.
+
+  Submit the number, e.g. `8484` or `XMAS{8484}`.
+value: 100
+type: standard
+state: visible
+version: "0.1"
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*18784\s*\}?', data: case_insensitive}
+tags:
+  - coding
+  - easy
+requirements:
+  - "Badge Trouble at the Bifrost Gate (Part 1)"
+hints:
+  - {content: "A set of badges that are currently inside is all the state you need.", cost: 25}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <title>July 2023 - Christmas in July</title>
+</head>
+<body>
+</head>
+
+<body>
+
+<h1>July 2023 - Christmas in July</h1>
+
+<!--
+INSTRUCTIONS:
+— Create a new <h2> and <ol> for each puzzle
+— If you want an answer to have a label, put
+  the text of the label in the note attribute of <li> label.
+  e.g. <li note="solution">The solution is PEANUTS</li>
+-->
+
+<div>
+	
+
+<p>Tap on any hint box to view it.</p>
+
+<h2>Location</h2>
+<ol>
+	
+	<li>Interesting that Lima was used?</li>
+	<li>Or perhaps also Romeo?</li>
+	<li>Find all the Phonetic NATO Alphabet</li>
+<li note = "Solution">KRINGLE</li>
+</ol>
+
+
+
+<h2>Christmas Movie Magic</h2>
+<ol>
+	
+	<li>All of these are referencing fairly famous movies</li>
+	<li>You need to change or add one letter to each movie's title to match the description</li>
+	<li>For example "Raiders of the Lost Ark" becomes HARK instead of ARC</li>
+	<li>What could the star ratings be used for?  Interesting that they are unique.</li>
+	<li>Order the added/changed letter by number of star ratings</li>
+<li note = "Solution">HOME ALONE</li>
+</ol>
+
+
+<h2>Naughty or Nice?</h2>
+<ol>
+	
+	<li>One of the names is Amelia Rose and she is naughty</li>
+    <li>Can you find the word in Amelia Rose that makes her naughty?</li>
+	<li>you can find LIAR between her two names</li>	
+	<li note='Solution'>CAROL</li>
+</ol>
+
+
+<h2>Tidying the Workshop</h2>
+<ol>
+	<li>Words will pair up to make Christmas items - but not exact spellings</li>
+	<li>MISSLE + TOE = MISTLETOE</li>
+	<li>Read the un-crossed out letters</li>
+	<li>Use the holly to create semaphore</li>
+	<li note='Solution'>ELF EMPLOYED</li>
+</ol>
+
+
+<h2>Wrap Music</h2>
+<ol>
+	<li>This is a nonogram</li>
+	<li>Once completed, read the letters clockwise in the image created</li>
+<li note='Solution'>AWREATHA FRANKLIN</li>
+</ol>
+
+<h2>Meta: The Twelve Days of Christmas</h2>
+<ol>
+	<li>Each activity can be categorized by the puzzle answers for each elf's puzzle </li>
+	<li>For example there are 3 Aretha Franklin songs listed for Pixel</li>
+	<li>Index hour into activity</li>
+</li>
+	<li note='Solution'>TIS THE SEASON</li>
+</ol>
+
+
+<h2>Bonus: Beach Day</h2>
+<ol>
+	<li>Find all the towels</li>
+	<li>The drawn 2x3 boxes look interesting</li>
+	<li>Use braille</li>
+	<li note="Solution">HE SLEIGHED</li>
+</ol>
+
+
+</div>
+
+<!------------------
+DON'T CHANGE ANYTHING BELOW THIS LINE.
+------------------>
+
+<style type="text/css">
+<! colors #F5f9e9 #C2C1A5  #3f4045  #30292F  #00000
+>
+html {font-size: 16px; line-height:1.4;}
+body {font-family: Helvetica;background-color:#FDFEFE  ;color:#2C3E50  ; position:relative;left: 30px}
+h2 {border-style: solid;border-width: 2px;color:#30292F; border-color: #30292F; border-radius: 15px;padding: 5px; background-color: #F5F9E9}
+.hint { font-weight: bold; font-family: sans-serif; cursor: pointer; cursor: hand }
+ol li { background: #eee; padding: .3em .5em; margin: 0 0 .4em; opacity: 0;color: black;max-width: 95%}
+.ready { opacity: 1; }
+.text { display: none; transition: all 200ms ease;}
+.show .text { display: block; }
+.note-text { display: inline-block; background: #333; color: white; padding: .3em .5em; border-radius: 0 4px 4px 0; margin: 0 .5em 0 -.5em; text-transform: uppercase; font-size: .8em; line-height: 1; font-weight: bold;}
+div {max-width: 50%}
+</style>
+<script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
+<script>
+$(function() {
+    $('ol li').each(function(i) {
+        $(this)
+            .wrapInner('<span class="text"></span>')
+            .addClass('ready');
+    })
+    .click(function(e) {
+        $(this).addClass('show');
+    })
+    .promise()
+    .done(function() {
+        $('[note]').each(function(i) {
+            $(this).prepend('<span class="note-text">' + $(this).attr('note') + '</span>');
+        });
+    });
+});
+</script>
+
+</body>
+</html>

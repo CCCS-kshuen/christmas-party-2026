@@ -1,0 +1,47 @@
+name: "Badge Trouble at the Bifrost Gate (Part 1)"
+author: "Game Master"
+category: "Workshop Coding"
+description: |
+  The workshop's **Bifrost Gate** logs every badge swipe. After last night's break-in,
+  Shifty from Elf Security wants to know how crowded the workshop got.
+
+  Each line of your input is one swipe: a time (`HH:MM:SS`), a badge, and `IN` or `OUT`.
+  The lines are already sorted by time, and no two swipes share a second.
+
+  The workshop is empty at `00:00:00`. Go through the log in order: every `IN` adds one
+  elf to the head count, and every `OUT` removes one. Don't worry about whether a swipe
+  makes sense. Just count.
+
+  Find the **highest head count** reached during the day, and the **first moment** it was
+  reached, as seconds since midnight. Your answer is those two numbers **multiplied together**.
+
+  Example:
+  ```
+  00:00:05 elf-1234 IN
+  00:00:09 elf-5678 IN
+  00:00:12 elf-4242 IN
+  00:00:20 elf-1234 OUT
+  00:00:31 elf-5678 OUT
+  00:00:33 elf-1234 IN
+  00:00:41 elf-4242 IN
+  00:00:47 elf-5678 IN
+  00:00:52 elf-4242 OUT
+  00:00:58 elf-4242 OUT
+  ```
+  The head count first reaches 3 at `00:00:12`. It reaches 4 at `00:00:47` (47 seconds),
+  and that's the highest it gets, so the answer is `4 * 47 = 188`.
+
+  Submit the number, e.g. `188` or `XMAS{188}`.
+value: 100
+type: standard
+state: visible
+version: "0.1"
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*6339486\s*\}?', data: case_insensitive}
+files:
+  - dist/input.txt
+tags:
+  - coding
+  - easy
+hints:
+  - {content: "Keep one running counter. Only update the best value when the counter goes strictly above it, so you keep the *first* time.", cost: 25}

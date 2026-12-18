@@ -1,0 +1,49 @@
+name: "Cutting Krampus Off (Part 1)"
+author: "Game Master"
+category: "Workshop Coding"
+description: |
+  Krampus has a foothold on `krampus-laptop` inside the North Pole network. Your input
+  is the workshop's firewall rule set. Each line is one rule:
+
+  ```
+  elf-ws-83 -> elf-ws-65 cost=72
+  ```
+
+  This means `elf-ws-83` may open connections to `elf-ws-65`. (The `cost` is for Part 2.)
+  Rules only work in the direction of the arrow. Once Krampus controls a host, he can use
+  that host's rules to pivot further.
+
+  Shifty needs the blast radius: find every host Krampus can reach from `krampus-laptop`,
+  directly or by pivoting (including `krampus-laptop` itself). Your answer is the **sum of
+  the `cost` of every rule whose source host is one of those hosts**.
+
+  Example:
+  ```
+  krampus-laptop -> elf-ws-01 cost=7
+  krampus-laptop -> elf-ws-02 cost=4
+  elf-ws-01 -> kafka-01 cost=3
+  elf-ws-01 -> db-01 cost=5
+  elf-ws-02 -> db-01 cost=6
+  kafka-01 -> sleigh-ctl cost=8
+  db-01 -> sleigh-ctl cost=6
+  hr-01 -> db-01 cost=9
+  sleigh-ctl -> hr-02 cost=2
+  ```
+  Krampus can reach every host except `hr-01`, because no rule leads to it. Every rule
+  except `hr-01 -> db-01` counts: `7+4+3+5+6+8+6+2 = 41`.
+
+  Submit the number, e.g. `41` or `XMAS{41}`.
+value: 200
+type: standard
+state: visible
+version: "0.1"
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*9380\s*\}?', data: case_insensitive}
+files:
+  - dist/input.txt
+tags:
+  - coding
+  - graphs
+  - hard
+hints:
+  - {content: "Build an adjacency list, then run a BFS/DFS from krampus-laptop. Rules pointing INTO a host don't matter unless their source is reachable.", cost: 50}

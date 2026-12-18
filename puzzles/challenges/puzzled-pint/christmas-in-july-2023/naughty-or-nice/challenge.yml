@@ -1,0 +1,21 @@
+name: "Christmas in July: Naughty or Nice?"
+author: Puzzled Pint
+category: "Puzzled Pint – Christmas in July"
+description: "A puzzle from the July 2023 Puzzled Pint set *Christmas in July* (puzzle by [Puzzled Pint](https://puzzledpint.org), CC BY-NC-SA 4.0). Download the PDF and solve it. Submit the answer word or phrase, optionally wrapped as `XMAS{...}`. Case and spaces don't matter."
+attribution: 'Puzzle by Puzzled Pint (https://puzzledpint.org), CC BY-NC-SA 4.0. Original: https://puzzledpint.org/events/july-2023/'
+value: 100
+type: standard
+
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*CAROL\s*\}?', data: case_insensitive}
+
+files:
+  - dist/MainSet_ChristmasInJuly2.pdf
+  - dist/Code_Sheet.pdf
+  - dist/Puzzling_Basics.pdf
+
+hints:
+  - {content: "Look across the gap between each child's first and last name for a hidden word that tells you if they're naughty or nice. Then think spots and dashes, with the trees as separators.", cost: 25}
+
+state: visible
+version: "0.1"

@@ -1,0 +1,19 @@
+name: "The Nightmare Before Christmas: Holiday Doors"
+author: Puzzled Pint
+category: "Puzzled Pint – The Nightmare Before Christmas"
+description: "A location puzzle from the December 2018 Puzzled Pint set *The Nightmare Before Christmas* (puzzle by [Puzzled Pint](https://puzzledpint.org), CC BY-NC-SA 4.0). Download the PDF and solve it. Submit the answer word or phrase, optionally wrapped as `XMAS{...}`. Case and spaces don't matter."
+attribution: 'Puzzle by Puzzled Pint (https://puzzledpint.org), CC BY-NC-SA 4.0. Original: https://puzzledpint.org/archive-puzzles/puzzles-december-2018/'
+value: 50
+type: standard
+
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*HOWL\s*\}?', data: case_insensitive}
+
+files:
+  - dist/00_Dec2018_Location.pdf
+
+hints:
+  - {content: "Use the riddle to rule out doors until only one is left. The numbers on that door index into the town name.", cost: 13}
+
+state: visible
+version: "0.1"

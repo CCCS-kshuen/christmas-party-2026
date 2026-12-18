@@ -1,0 +1,21 @@
+name: "Christmas in July: Tidying the Workshop"
+author: Puzzled Pint
+category: "Puzzled Pint – Christmas in July"
+description: "A puzzle from the July 2023 Puzzled Pint set *Christmas in July* (puzzle by [Puzzled Pint](https://puzzledpint.org), CC BY-NC-SA 4.0). Download the PDF and solve it. Submit the answer word or phrase, optionally wrapped as `XMAS{...}`. Case and spaces don't matter."
+attribution: 'Puzzle by Puzzled Pint (https://puzzledpint.org), CC BY-NC-SA 4.0. Original: https://puzzledpint.org/events/july-2023/'
+value: 100
+type: standard
+
+flags:
+  - {type: regex, content: '(XMAS\{)?\s*ELF[\s_-]*EMPLOYED\s*\}?', data: case_insensitive}
+
+files:
+  - dist/MainSet_ChristmasInJuly3.pdf
+  - dist/Code_Sheet.pdf
+  - dist/Puzzling_Basics.pdf
+
+hints:
+  - {content: "Pair one left answer with one right answer to sound out a Christmas item (like MISSLE + TOE). Draw the connecting lines, read the letters they leave alone, then do what those letters say with the holly.", cost: 25}
+
+state: visible
+version: "0.1"
